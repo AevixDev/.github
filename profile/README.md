@@ -31,13 +31,13 @@
 
 | Package | Description · Описание | Status |
 |---------|------------------------|--------|
-| [`aevix`](https://github.com/aevix/aevix) | CMS framework — SvelteKit + Hono + Prisma + better-auth | 🚧 WIP |
-| [`@aevix/atom`](https://github.com/aevix/atom) | Web Component UI library with framework wrappers | 🚧 WIP |
-| [`@aevix/studio`](https://github.com/aevix/studio) | Visual admin panel built on `@aevix/atom` | 🚧 WIP |
-| [`@aevix/cli`](https://github.com/aevix/cli) | CLI — `aevix create`, `aevix add`, `aevix generate` | 🚧 WIP |
-| [`@aevix/configs`](https://github.com/aevix/configs) | Shared linter & formatter configs (TS, Rust, Python, Zig) | 🚧 WIP |
-| [`@aevix/types`](https://github.com/aevix/types) | Shared TypeScript types across the ecosystem | 🚧 WIP |
-| [`@aevix/plugin-example`](https://github.com/aevix/plugin-example) | Reference plugin for Aevix | 🚧 WIP |
+| [`aevix`](https://github.com/AevixDev/aevix) | CMS framework — SvelteKit + Hono + Prisma + better-auth | 🚧 WIP |
+| [`@aevix/atom`](https://github.com/AevixDev/atom) | Web Component UI library with framework wrappers | 🚧 WIP |
+| [`@aevix/studio`](https://github.com/AevixDev/studio) | Visual admin panel built on `@aevix/atom` | 🚧 WIP |
+| [`@aevix/cli`](https://github.com/AevixDev/cli) | CLI — `aevix create`, `aevix add`, `aevix generate` | 🚧 WIP |
+| [`@aevix/configs`](https://github.com/AevixDev/configs) | Shared linter & formatter configs (TS, Rust, Python, Zig) | 🚧 WIP |
+| [`@aevix/types`](https://github.com/AevixDev/types) | Shared TypeScript types across the ecosystem | 🚧 WIP |
+| [`@aevix/plugin-example`](https://github.com/AevixDev/plugin-example) | Reference plugin for Aevix | 🚧 WIP |
 
 ---
 
